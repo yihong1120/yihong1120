@@ -1,8 +1,10 @@
 **English** · [繁體中文](./README-zh-tw.md) · [Français](./README-fr.md)
 
-# Hi, I’m Yi-Hung Wong
+# ![Yi-Hung Wong · Machine Learning Engineer · Hsinchu, Taiwan](./assets/profile-banner.svg)
 
 I’m a machine learning engineer at MediaTek in Hsinchu, Taiwan. I enjoy using Python to explore data, and I also write C# and Swift. What interests me most about machine learning is what happens after an experiment. How do you tell whether a model works well, and how do you put it in someone’s hands?
+
+![Python](./assets/badges/python.svg) ![C#](./assets/badges/csharp.svg) ![Swift](./assets/badges/swift.svg) ![PyTorch](./assets/badges/pytorch.svg) ![TensorFlow](./assets/badges/tensorflow.svg)
 
 ## What I’m exploring
 

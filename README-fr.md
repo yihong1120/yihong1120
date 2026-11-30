@@ -1,8 +1,10 @@
 [English](./README.md) · [繁體中文](./README-zh-tw.md) · **Français**
 
-# Bonjour, je m’appelle Yi-Hung Wong
+# ![Yi-Hung Wong · Ingénieur en apprentissage automatique · Hsinchu, Taïwan](./assets/profile-banner.svg)
 
 Je suis ingénieur en apprentissage automatique chez MediaTek à Hsinchu, à Taïwan. J’aime explorer des données en Python et je programme aussi en C# et en Swift. Ce qui m’intéresse le plus, c’est ce qui se passe après une expérience. Comment évaluer un modèle et le mettre à la portée de celles et ceux qui en ont besoin ?
+
+![Python](./assets/badges/python.svg) ![C#](./assets/badges/csharp.svg) ![Swift](./assets/badges/swift.svg) ![PyTorch](./assets/badges/pytorch.svg) ![TensorFlow](./assets/badges/tensorflow.svg)
 
 ## Ce que j’explore
 
