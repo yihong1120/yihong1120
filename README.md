@@ -10,7 +10,7 @@ Hi, I’m Yi-Hung. I’m a machine learning engineer at MediaTek in Hsinchu, Tai
 
 **What are those repositories written in?** Each counts once under its primary language on GitHub. Grey marks repositories without a language label. The figures exclude repositories I forked from others.
 
-![Repositories by primary language · Python (23), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Unclassified (3)](./assets/language-mix.svg)
+![Repositories by primary language · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Unclassified (2)](./assets/language-mix.svg)
 
 ## Questions I’m exploring
 

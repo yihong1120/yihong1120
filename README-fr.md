@@ -10,7 +10,7 @@ Bonjour, je m’appelle Yi-Hung. Je suis ingénieur en apprentissage automatique
 
 **Quels langages trouve-t-on dans ces dépôts ?** Chaque dépôt compte une fois, selon le langage principal identifié par GitHub. Le gris indique les dépôts sans langage identifié. Les chiffres excluent les dépôts que j’ai créés en faisant un fork.
 
-![Dépôts par langage principal · Python (23), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Sans langage identifié (3)](./assets/language-mix.svg)
+![Dépôts par langage principal · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Sans langage identifié (2)](./assets/language-mix.svg)
 
 ## Les questions que j’explore
 

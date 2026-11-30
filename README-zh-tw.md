@@ -10,7 +10,7 @@
 
 **這些儲存庫使用哪些語言？** 每個儲存庫依 GitHub 判定的主要語言計一次。灰色代表尚未標示語言，統計範圍排除我 fork 自他人的儲存庫。
 
-![各主要語言的儲存庫數量 · Python (23), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), 未分類 (3)](./assets/language-mix.svg)
+![各主要語言的儲存庫數量 · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), 未分類 (2)](./assets/language-mix.svg)
 
 ## 我在探索什麼
 
