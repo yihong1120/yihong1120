@@ -1,17 +1,25 @@
 [English](./README.md) · [繁體中文](./README-zh-tw.md) · **Français**
 
-# ![Yi-Hung Wong · Ingénieur en apprentissage automatique · Hsinchu, Taïwan](./assets/profile-banner.svg)
+# ![Yi-Hung Wong, ingénieur en apprentissage automatique, à côté d’un timbre illustrant la porte de l’Est de Hsinchu](./assets/profile-banner.svg)
 
-Je suis ingénieur en apprentissage automatique chez MediaTek à Hsinchu, à Taïwan. J’aime explorer des données en Python et je programme aussi en C# et en Swift. Ce qui m’intéresse le plus, c’est ce qui se passe après une expérience. Comment évaluer un modèle et le mettre à la portée de celles et ceux qui en ont besoin ?
+Bonjour, je m’appelle Yi-Hung. Je suis ingénieur en apprentissage automatique chez MediaTek à Hsinchu, à Taïwan. J’explore des données en Python et je programme aussi en C# et en Swift. Après l’entraînement d’un modèle, deux questions m’intéressent. Fonctionnera-t-il dans un autre contexte ? Comment le mettre entre les mains de quelqu’un qui en a besoin ?
+
+## Mon activité GitHub en chiffres
+
+[![35 dépôts publics · 445 étoiles · 60 forks](./assets/profile-stats.svg)](https://github.com/yihong1120?tab=repositories&type=source)
+
+**Quels langages trouve-t-on dans ces dépôts ?** Chaque dépôt compte une fois, selon le langage principal identifié par GitHub. Le gris indique les dépôts sans langage identifié. Les chiffres excluent les dépôts que j’ai créés en faisant un fork.
+
+![Dépôts par langage principal · Python (23), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Sans langage identifié (3)](./assets/language-mix.svg)
+
+## Les questions que j’explore
+
+- **Vision par ordinateur** — Que manque un modèle quand l’éclairage ou l’angle de prise de vue change ?
+- **Modèles de langage** — Comment un modèle peut-il utiliser des outils pour modifier le document sur lequel on travaille ?
+- **Informatique en nuage** — Comment rendre le même modèle accessible depuis un navigateur ou un téléphone ?
 
 ![Python](./assets/badges/python.svg) ![C#](./assets/badges/csharp.svg) ![Swift](./assets/badges/swift.svg) ![PyTorch](./assets/badges/pytorch.svg) ![TensorFlow](./assets/badges/tensorflow.svg)
 
-## Ce que j’explore
-
-- **Vision par ordinateur** — J’utilise PyTorch et TensorFlow pour expérimenter en reconnaissance d’images et comprendre ce qu’un modèle repère ou laisse échapper selon la scène.
-- **Modèles de langage** — Je m’intéresse à la manière dont ces modèles utilisent des outils, notamment pour traiter des documents et automatiser des tâches répétitives.
-- **Informatique en nuage** — J’aime chercher comment déployer un modèle sous forme de service accessible depuis un navigateur ou un téléphone.
-
-Si vous travaillez sur l’apprentissage automatique, l’analyse de données ou le déploiement dans le cloud, je serais ravi d’échanger avec vous.
+Si vous travaillez sur ces questions, je serais ravi d’en discuter.
 
 [Courriel](mailto:qazsx748596@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yi-hung-wong-7b7859a1/) · [Instagram](https://www.instagram.com/yihong1120/) · [Facebook](https://fb.com/翁逸宏)

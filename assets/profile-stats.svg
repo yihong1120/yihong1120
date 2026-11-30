@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="165" viewBox="0 0 960 165" role="img" aria-labelledby="title description">
+  <title id="title">Public repository statistics for yihong1120</title>
+  <desc id="description">35 owned public repositories excluding forks, with 445 stars and 60 forks in total.</desc>
+  <rect width="960" height="165" rx="12" fill="#f7f1df"/>
+  <path d="M320 29v107m320-107v107" stroke="#c8c6b5" stroke-width="1.5"/>
+  <g fill="#192d2e" font-family="Arial, Helvetica, sans-serif">
+  <g transform="translate(35 0)">
+    <text x="0" y="88" font-size="74" font-weight="700" letter-spacing="-3">35</text>
+    <g transform="translate(0 108)" fill="none" stroke="#236c64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0 0 4h13M4 5v16M8 7h6"/></g>
+    <text x="36" y="130" font-size="30">Public repos</text>
+  </g>
+  <g transform="translate(355 0)">
+    <text x="0" y="88" font-size="74" font-weight="700" letter-spacing="-3">445</text>
+    <g transform="translate(0 108)" fill="none" stroke="#c95639" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.4 7 .9-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-.9Z"/></g>
+    <text x="36" y="130" font-size="30">Total stars</text>
+  </g>
+  <g transform="translate(675 0)">
+    <text x="0" y="88" font-size="74" font-weight="700" letter-spacing="-3">60</text>
+    <g transform="translate(0 108)" fill="none" stroke="#236c64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="4" r="2.5"/><circle cx="18" cy="4" r="2.5"/><circle cx="12" cy="20" r="2.5"/><path d="M6 7v1q0 4 6 4t6-4V7m-6 5v5"/></g>
+    <text x="36" y="130" font-size="30">Total forks</text>
+  </g>
+  </g>
+</svg>

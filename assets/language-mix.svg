@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 640 216" role="img" aria-labelledby="title desc">
+<title id="title">Primary language by repository</title>
+<desc id="desc">Python: 23, Jupyter Notebook: 3, Dart: 2, Shell: 2, Kotlin: 1, Swift: 1, Unclassified: 3</desc>
+<rect width="640" height="216" rx="8" fill="#192d2e"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#f7f1df">
+<rect x="22.00" y="19" width="391.66" height="32" fill="#a1dac3"/>
+<path d="M39.03 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M56.06 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M73.09 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M90.11 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M107.14 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M124.17 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M141.20 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M158.23 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M175.26 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M192.29 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M209.31 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M226.34 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M243.37 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M260.40 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M277.43 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M294.46 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M311.49 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M328.51 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M345.54 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M362.57 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M379.60 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M396.63 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<circle cx="27" cy="81" r="5" fill="#a1dac3"/>
+<text x="42" y="87">Python</text>
+<text x="296" y="87" text-anchor="end" font-weight="700">23</text>
+<rect x="413.66" y="19" width="51.09" height="32" fill="#f98e6a"/>
+<path d="M430.69 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M447.71 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M413.66 19v32" stroke="#192d2e" stroke-width="3"/>
+<circle cx="27" cy="113" r="5" fill="#f98e6a"/>
+<text x="42" y="119">Jupyter Notebook</text>
+<text x="296" y="119" text-anchor="end" font-weight="700">3</text>
+<rect x="464.74" y="19" width="34.06" height="32" fill="#eec774"/>
+<path d="M481.77 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M464.74 19v32" stroke="#192d2e" stroke-width="3"/>
+<circle cx="27" cy="145" r="5" fill="#eec774"/>
+<text x="42" y="151">Dart</text>
+<text x="296" y="151" text-anchor="end" font-weight="700">2</text>
+<rect x="498.80" y="19" width="34.06" height="32" fill="#86b9dc"/>
+<path d="M515.83 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M498.80 19v32" stroke="#192d2e" stroke-width="3"/>
+<circle cx="27" cy="177" r="5" fill="#86b9dc"/>
+<text x="42" y="183">Shell</text>
+<text x="296" y="183" text-anchor="end" font-weight="700">2</text>
+<rect x="532.86" y="19" width="17.03" height="32" fill="#b8a3c9"/>
+<path d="M532.86 19v32" stroke="#192d2e" stroke-width="3"/>
+<circle cx="338" cy="81" r="5" fill="#b8a3c9"/>
+<text x="353" y="87">Kotlin</text>
+<text x="607" y="87" text-anchor="end" font-weight="700">1</text>
+<rect x="549.89" y="19" width="17.03" height="32" fill="#d5d7ac"/>
+<path d="M549.89 19v32" stroke="#192d2e" stroke-width="3"/>
+<circle cx="338" cy="113" r="5" fill="#d5d7ac"/>
+<text x="353" y="119">Swift</text>
+<text x="607" y="119" text-anchor="end" font-weight="700">1</text>
+<rect x="566.91" y="19" width="51.09" height="32" fill="#94a3a2"/>
+<path d="M583.94 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M600.97 19v32" stroke="#192d2e" stroke-width="1.5"/>
+<path d="M566.91 19v32" stroke="#192d2e" stroke-width="3"/>
+<circle cx="338" cy="145" r="5" fill="#94a3a2"/>
+<text x="353" y="151">Unclassified</text>
+<text x="607" y="151" text-anchor="end" font-weight="700">3</text>
+</g></svg>

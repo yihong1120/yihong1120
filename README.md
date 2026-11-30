@@ -1,17 +1,25 @@
 **English** · [繁體中文](./README-zh-tw.md) · [Français](./README-fr.md)
 
-# ![Yi-Hung Wong · Machine Learning Engineer · Hsinchu, Taiwan](./assets/profile-banner.svg)
+# ![Yi-Hung Wong, machine learning engineer, beside an illustrated stamp of Hsinchu’s East Gate](./assets/profile-banner.svg)
 
-I’m a machine learning engineer at MediaTek in Hsinchu, Taiwan. I enjoy using Python to explore data, and I also write C# and Swift. What interests me most about machine learning is what happens after an experiment. How do you tell whether a model works well, and how do you put it in someone’s hands?
+Hi, I’m Yi-Hung. I’m a machine learning engineer at MediaTek in Hsinchu, Taiwan. I use Python to explore data, and I also write C# and Swift. Once a model is trained, two questions keep me interested. Will it still work in a different setting? How do I get it into the hands of someone who could use it?
+
+## My GitHub in numbers
+
+[![35 public repositories · 445 stars · 60 forks](./assets/profile-stats.svg)](https://github.com/yihong1120?tab=repositories&type=source)
+
+**What are those repositories written in?** Each counts once under its primary language on GitHub. Grey marks repositories without a language label. The figures exclude repositories I forked from others.
+
+![Repositories by primary language · Python (23), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Unclassified (3)](./assets/language-mix.svg)
+
+## Questions I’m exploring
+
+- **Computer vision** — What does a vision model miss when the lighting or camera angle changes?
+- **Language models** — How can a model use tools to edit the document someone is working on?
+- **Cloud computing** — How can the same model serve someone using a browser or a phone?
 
 ![Python](./assets/badges/python.svg) ![C#](./assets/badges/csharp.svg) ![Swift](./assets/badges/swift.svg) ![PyTorch](./assets/badges/pytorch.svg) ![TensorFlow](./assets/badges/tensorflow.svg)
 
-## What I’m exploring
-
-- **Computer vision** — I use PyTorch and TensorFlow to experiment with image recognition and see what a model picks up or misses across different scenes.
-- **Language models** — I’m curious about how language models use tools, especially for working with documents and automating repetitive tasks.
-- **Cloud computing** — I like figuring out how to deploy a model as a service that people can use from a browser or a phone.
-
-If you’re working on machine learning, data analysis or cloud deployment, I’d love to compare notes.
+If you’re working on any of these questions, I’d love to compare notes.
 
 [Email](mailto:qazsx748596@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yi-hung-wong-7b7859a1/) · [Instagram](https://www.instagram.com/yihong1120/) · [Facebook](https://fb.com/翁逸宏)
