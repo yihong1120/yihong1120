@@ -6,11 +6,11 @@
 
 ## 我的 GitHub 足跡
 
-[![35 個公開儲存庫 · 445 顆星 · 60 次 fork](./assets/profile-stats.svg)](https://github.com/yihong1120?tab=repositories&type=source)
+[<img src="./assets/profile-stats.svg" width="960" alt="35 個公開儲存庫 · 445 顆星 · 60 次 fork">](https://github.com/yihong1120?tab=repositories&type=source)
 
 **這些儲存庫使用哪些語言？** 每個儲存庫依 GitHub 判定的主要語言計一次。灰色代表尚未標示語言，統計範圍排除我 fork 自他人的儲存庫。
 
-![各主要語言的儲存庫數量 · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), 未分類 (2)](./assets/language-mix.svg)
+<img src="./assets/language-mix.svg" width="960" alt="各主要語言的儲存庫數量 · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), 未分類 (2)">
 
 ## 我在探索什麼
 

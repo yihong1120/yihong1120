@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="134.5" height="28" role="img" aria-label="TENSORFLOW"><title>TENSORFLOW</title><g shape-rendering="crispEdges"><rect width="134.5" height="28" fill="#203536"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><image x="9" y="7" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZjMTc1IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGVuc29yRmxvdzwvdGl0bGU+PHBhdGggZD0iTTEuMjkyIDUuODU2TDExLjU0IDB2MjRsLTQuMDk1LTIuMzc4VjcuNjAzbC02LjE2OCAzLjU2NC4wMTUtNS4zMXptMjEuNDMgNS4zMTFsLS4wMTQtNS4zMUwxMi40NiAwdjI0bDQuMDk1LTIuMzc4VjE0Ljg3bDMuMDkyIDEuNzg4LS4wMTgtNC42MTgtMy4wNzQtMS43NTZWNy42MDNsNi4xNjggMy41NjR6Ii8+PC9zdmc+"/><text transform="scale(.1)" x="772.5" y="175" textLength="905" font-weight="bold">TENSORFLOW</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="23" viewBox="0 0 92 23" role="img" aria-labelledby="title">
+  <title id="title">TensorFlow</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #243330; stroke: #50625a }
+      path { fill: #f7c477 }
+      text { fill: #e4ece3 }
+    }
+  </style>
+  <rect x=".5" y=".5" width="91" height="22" rx="5" fill="#f5f2e8" stroke="#c8c7b9"/>
+  <path fill="#895512" transform="translate(7 5) scale(.542)" d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z"/>
+  <text x="25" y="15.5" fill="#273b3b" font-family="Arial, Helvetica, sans-serif" font-size="11.5">TensorFlow</text>
+</svg>

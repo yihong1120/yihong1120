@@ -6,11 +6,11 @@ Hi, I’m Yi-Hung. I’m a machine learning engineer at MediaTek in Hsinchu, Tai
 
 ## My GitHub in numbers
 
-[![35 public repositories · 445 stars · 60 forks](./assets/profile-stats.svg)](https://github.com/yihong1120?tab=repositories&type=source)
+[<img src="./assets/profile-stats.svg" width="960" alt="35 public repositories · 445 stars · 60 forks">](https://github.com/yihong1120?tab=repositories&type=source)
 
 **What are those repositories written in?** Each counts once under its primary language on GitHub. Grey marks repositories without a language label. The figures exclude repositories I forked from others.
 
-![Repositories by primary language · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Unclassified (2)](./assets/language-mix.svg)
+<img src="./assets/language-mix.svg" width="960" alt="Repositories by primary language · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Unclassified (2)">
 
 ## Questions I’m exploring
 

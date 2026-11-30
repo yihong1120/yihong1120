@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 from collections import Counter
+from html import escape
 from pathlib import Path
 
 OWNER = "yihong1120"
@@ -31,28 +32,51 @@ def render(repos, stars, forks):
     metrics = [
         ("Public repos", repos, "#236c64",
          '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0 0 4h13M4 5v16M8 7h6"/>'),
-        ("Total stars", stars, "#c95639",
+        ("Stars", stars, "#c95639",
          '<path d="m12 2 3.1 6.4 7 .9-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-.9Z"/>'),
-        ("Total forks", forks, "#236c64",
+        ("Forks", forks, "#236c64",
          '<circle cx="6" cy="4" r="2.5"/><circle cx="18" cy="4" r="2.5"/>'
          '<circle cx="12" cy="20" r="2.5"/><path d="M6 7v1q0 4 6 4t6-4V7m-6 5v5"/>'),
     ]
     columns = []
     for index, (label, value, color, icon) in enumerate(metrics):
-        columns.append(f'''  <g transform="translate({index * 320 + 35} 0)">
-    <text x="0" y="88" font-size="74" font-weight="700" letter-spacing="-3">{value:,}</text>
-    <g transform="translate(0 108)" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{icon}</g>
-    <text x="36" y="130" font-size="30">{label}</text>
-  </g>''')
+        columns.append(f'''  <svg x="{index * 100 / 3:.4f}%" width="33.3333%" height="96">
+    <svg x="8%" y="17" width="16" height="16" viewBox="0 0 26 26" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{icon}</svg>
+    <text x="8%" dx="21" y="30" class="label">{label}</text>
+    <text x="8%" y="76" class="value">{value:,}</text>
+  </svg>''')
     cells = "\n".join(columns)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="165" viewBox="0 0 960 165" role="img" aria-labelledby="title description">
+    # A percentage width with no root viewBox keeps type in CSS pixels as the README narrows.
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="96" role="img" aria-labelledby="title description">
   <title id="title">Public repository statistics for {OWNER}</title>
   <desc id="description">{repos:,} owned public repositories excluding forks, with {stars:,} stars and {forks:,} forks in total.</desc>
-  <rect width="960" height="165" rx="12" fill="#f7f1df"/>
-  <path d="M320 29v107m320-107v107" stroke="#c8c6b5" stroke-width="1.5"/>
-  <g fill="#192d2e" font-family="Arial, Helvetica, sans-serif">
-{cells}
+  <style>
+    text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif }}
+    .label {{ font-size: 14px; fill: #435752 }}
+    .value {{ font-size: 38px; font-weight: 650; letter-spacing: -1px; fill: #192d2e }}
+    @media (max-width: 550px) {{
+      .label {{ font-size: 12px }}
+      .value {{ font-size: 29px }}
+    }}
+    @media (max-width: 340px) {{
+      .value {{ font-size: 26px }}
+      .label {{ transform: translateX(-3px) }}
+    }}
+    @media (prefers-color-scheme: dark) {{
+      .paper {{ fill: #293633 }}
+      .rule {{ stroke: #4e6059 }}
+      .value {{ fill: #f7f1df }}
+      .label {{ fill: #c8d5cb }}
+      svg[stroke] {{ stroke: #a1dac3 }}
+      svg[stroke="#c95639"] {{ stroke: #f98e6a }}
+    }}
+  </style>
+  <rect class="paper" width="100%" height="96" rx="8" fill="#f7f1df"/>
+  <g class="rule" stroke="#c8c6b5">
+    <line x1="33.3333%" x2="33.3333%" y1="16" y2="80"/>
+    <line x1="66.6667%" x2="66.6667%" y1="16" y2="80"/>
   </g>
+{cells}
 </svg>
 '''
 
@@ -71,8 +95,8 @@ def update_image_descriptions(repos, stars, forks, languages):
         content = path.read_text(encoding="utf-8")
         legend = ", ".join(f"{name or unclassified} ({count})" for name, count in languages)
         for image, alt in [("profile-stats", totals), ("language-mix", f"{label} · {legend}")]:
-            pattern = rf"!\[[^\]\n]*\](?=\(\./assets/{image}\.svg\))"
-            content, matches = re.subn(pattern, lambda _: f"![{alt}]", content)
+            pattern = rf'(<img src="\./assets/{image}\.svg" width="960" alt=")[^"]*(")'
+            content, matches = re.subn(pattern, lambda m: m[1] + escape(alt, quote=True) + m[2], content)
             if matches != 1:
                 raise ValueError(f"Expected one {image} in {filename}")
         path.write_text(content, encoding="utf-8")

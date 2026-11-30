@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="105.75" height="28" role="img" aria-label="PYTORCH"><title>PYTORCH</title><g shape-rendering="crispEdges"><rect width="105.75" height="28" fill="#203536"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><image x="9" y="7" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmY5NDczIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+UHlUb3JjaDwvdGl0bGU+PHBhdGggZD0iTTEyLjAwNSAwTDQuOTUyIDcuMDUzYTkuODY1IDkuODY1IDAgMDAwIDE0LjAyMiA5Ljg2NiA5Ljg2NiAwIDAwMTQuMDIyIDBjMy45ODQtMy45IDMuOTg2LTEwLjIwNS4wODUtMTQuMDIzbC0xLjc0NCAxLjc0M2MyLjkwNCAyLjkwNSAyLjkwNCA3LjYzNCAwIDEwLjUzOHMtNy42MzQgMi45MDQtMTAuNTM4IDAtMi45MDQtNy42MzQgMC0xMC41MzhsNC42NDctNC42NDYuNTgyLS42NjV6bTMuNTY4IDMuODk5YTEuMzI3IDEuMzI3IDAgMDAtMS4zMjcgMS4zMjcgMS4zMjcgMS4zMjcgMCAwMDEuMzI3IDEuMzI4QTEuMzI3IDEuMzI3IDAgMDAxNi45IDUuMjI2IDEuMzI3IDEuMzI3IDAgMDAxNS41NzMgMy45eiIvPjwvc3ZnPg=="/><text transform="scale(.1)" x="628.75" y="175" textLength="617.5" font-weight="bold">PYTORCH</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="23" viewBox="0 0 75 23" role="img" aria-labelledby="title">
+  <title id="title">PyTorch</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #243330; stroke: #50625a }
+      path { fill: #ff9b80 }
+      text { fill: #e4ece3 }
+    }
+  </style>
+  <rect x=".5" y=".5" width="74" height="22" rx="5" fill="#f5f2e8" stroke="#c8c7b9"/>
+  <path fill="#a43b28" transform="translate(7 5) scale(.542)" d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z"/>
+  <text x="25" y="15.5" fill="#273b3b" font-family="Arial, Helvetica, sans-serif" font-size="11.5">PyTorch</text>
+</svg>
