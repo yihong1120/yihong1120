@@ -1,30 +1,27 @@
-🇬🇧 [English](./README.md) | 🇹🇼 [繁體中文](./README-zh-tw.md) | 🇫🇷 [Français](./README-fr.md)
+[English](./README.md) · **繁體中文** · [Français](./README-fr.md)
 
-<h1 align="center">你好 👋，我是 YI HUNG, WONG</h1>
-<h3 align="center">我是來自台灣的 ML/DL 工程師。</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yihong1120&label=個人檔案瀏覽次數&color=0e75b6&style=flat" alt="yihong1120" /> </p>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yihong1120" alt="yihong1120" /></a> </p>
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+# 翁逸宏 Yi-Hung Wong
 
-- 🔭 我目前在 MediaTek 服務
+**機器學習工程師 · 聯發科技 · 台灣新竹**
 
-- 🌱 我目前正在學習 Cloud Computation, LLM, Computer Vision
+我做電腦視覺，把攝影機拍到的畫面轉成現場人員可以處理的警示。我也開發 Word 文件自動化工具和 Telegram 聊天機器人，讓人能在熟悉的軟體裡使用 AI。
 
-- 💬 關於 Python, Cloud Computing, Tensorflow, Pytorch 可以問我
+## 工地危害偵測
 
-- 📫 聯絡我的方式: qazsx748596@gmail.com
+辨識安全帽，是找出畫面裡的物件。判斷工人是否太靠近高空作業車，還得看兩者的相對位置。這個專案把 YOLO 偵測結果和距離、工區邊界等規則結合，讓現場人員收到警示後，能回看觸發警示的畫面。
 
-<h3 align="left">與我聯繫:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yi-hung-wong-7b7859a1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yi-hung-wong-7b7859a1" height="30" width="40" /></a>
-<a href="https://fb.com/翁逸宏" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="翁逸宏" height="30" width="40" /></a>
-<a href="https://instagram.com/yihong1120" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yihong1120" height="30" width="40" /></a>
-</p>
-<h3 align="left">我使用的語言和工具:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| 人員過於接近機具 | 人員進入管制區 |
+| :--- | :--- |
+| ![高空作業車旁的工人被標記為距離過近](https://raw.githubusercontent.com/yihong1120/Construction-Hazard-Detection/6d47683116ea2548c6f65b5ba43c6c219536df9c/assets/images/demo/person_near_machinery.jpg) | ![系統標出進入交通錐圍設區域的人員](https://raw.githubusercontent.com/yihong1120/Construction-Hazard-Detection/6d47683116ea2548c6f65b5ba43c6c219536df9c/assets/images/demo/persons_in_restricted_zones.jpg) |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yihong1120&show_icons=true&locale=en&layout=compact" alt="yihong1120" /></p>
+[查看專案與架構](https://github.com/yihong1120/Construction-Hazard-Detection/blob/HEAD/README-zh-tw.md) · [瀏覽偵測模型](https://huggingface.co/yihong1120/Construction-Hazard-Detection)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yihong1120&show_icons=true&locale=en" alt="yihong1120" /></p>
+## 其他作品
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yihong1120&" alt="yihong1120" /></p>
+- **[Word Automation MCP](https://github.com/yihong1120/Word-Automation-MCP)** 讓 AI 助理透過 Windows 上的 Word 桌面程式編輯文件。
+- **[VisionSnap](https://github.com/yihong1120/VisionSnap)** 將 iPhone 拍到的影像送到 Google Cloud 上的 YOLOv8 模型，再把辨識結果顯示在手機上。
+- **[Llama2 Telegram Bot](https://github.com/yihong1120/Llama2-Telegram-Bot)** 把 Llama 2 接進 Telegram，讓使用者直接在聊天室裡和模型對話。
+
+---
+
+[電子郵件](mailto:qazsx748596@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yi-hung-wong-7b7859a1/) · [Instagram](https://www.instagram.com/yihong1120/) · [Facebook](https://fb.com/翁逸宏)

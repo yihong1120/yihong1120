@@ -1,31 +1,27 @@
-🇬🇧 [English](./README.md) | 🇹🇼 [繁體中文](./README-zh-tw.md) | 🇫🇷 [Français](./README-fr.md)
+[English](./README.md) · [繁體中文](./README-zh-tw.md) · **Français**
 
-<h1 align="center">Salut 👋, je suis YI HUNG, WONG</h1>
-<h3 align="center">Un ingénieur en ML/DL de Taiwan.</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yihong1120&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="yihong1120" /> </p>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yihong1120" alt="yihong1120" /></a> </p>
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+# Yi-Hung Wong
 
-- 🔭 Je travaille actuellement chez MediaTek
+**Ingénieur en apprentissage automatique chez MediaTek · Hsinchu, Taïwan**
 
-- 🌱 J'apprends actuellement Cloud Computation, LLM, Computer Vision
+Je développe des systèmes de vision par ordinateur qui signalent aux équipes de terrain les risques visibles à la caméra. Je crée aussi des outils pour utiliser l’IA dans des applications du quotidien, de Word à Telegram.
 
-- 💬 Demandez-moi à propos de Python, Cloud Computing, Tensorflow, Pytorch
+## Détection des risques sur les chantiers
 
-- 📫 Comment me joindre: qazsx748596@gmail.com
+Un modèle peut reconnaître un casque. Pour déterminer si une personne se tient trop près d’une nacelle élévatrice, il faut aussi situer l’une par rapport à l’autre. Ce projet associe les détections de YOLO à des règles de distance et de délimitation des zones. L’équipe peut ensuite consulter les images à l’origine de chaque alerte.
 
-<h3 align="left">Connectez-vous avec moi :</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yi-hung-wong-7b7859a1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yi-hung-wong-7b7859a1" height="30" width="40" /></a>
-<a href="https://fb.com/翁逸宏" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="翁逸宏" height="30" width="40" /></a>
-<a href="https://instagram.com/yihong1120" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yihong1120" height="30" width="40" /></a>
-</p>
+| Personne à proximité d’un engin | Personne en zone interdite |
+| :--- | :--- |
+| ![Une alerte signale une personne près d’une nacelle élévatrice](https://raw.githubusercontent.com/yihong1120/Construction-Hazard-Detection/6d47683116ea2548c6f65b5ba43c6c219536df9c/assets/images/demo/person_near_machinery.jpg) | ![Des personnes sont détectées dans une zone délimitée par des cônes](https://raw.githubusercontent.com/yihong1120/Construction-Hazard-Detection/6d47683116ea2548c6f65b5ba43c6c219536df9c/assets/images/demo/persons_in_restricted_zones.jpg) |
 
-<h3 align="left">Langages et outils :</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+[Découvrir le projet](https://github.com/yihong1120/Construction-Hazard-Detection) · [Consulter les modèles de détection](https://huggingface.co/yihong1120/Construction-Hazard-Detection)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yihong1120&show_icons=true&locale=en&layout=compact" alt="yihong1120" /></p>
+## Autres projets
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yihong1120&show_icons=true&locale=en" alt="yihong1120" /></p>
+- **[Word Automation MCP](https://github.com/yihong1120/Word-Automation-MCP)** permet à un assistant IA de modifier des documents dans l’application Word sous Windows.
+- **[VisionSnap](https://github.com/yihong1120/VisionSnap)** envoie les images d’un iPhone à un modèle YOLOv8 sur Google Cloud, puis affiche les résultats sur le téléphone.
+- **[Llama2 Telegram Bot](https://github.com/yihong1120/Llama2-Telegram-Bot)** permet de dialoguer avec Llama 2 directement dans Telegram.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yihong1120&" alt="yihong1120" /></p>
+---
+
+[Courriel](mailto:qazsx748596@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yi-hung-wong-7b7859a1/) · [Instagram](https://www.instagram.com/yihong1120/) · [Facebook](https://fb.com/翁逸宏)
