@@ -6,11 +6,11 @@ Bonjour, je m’appelle Yi-Hung. Je suis ingénieur en apprentissage automatique
 
 ## Mon activité GitHub en chiffres
 
-[<img src="./assets/profile-stats.svg" width="960" alt="35 dépôts publics · 453 étoiles · 61 forks">](https://github.com/yihong1120?tab=repositories&type=source)
+[<img src="./assets/profile-stats.svg" width="960" alt="36 dépôts publics · 453 étoiles · 61 forks">](https://github.com/yihong1120?tab=repositories&type=source)
 
 **Quels langages trouve-t-on dans ces dépôts ?** Chaque dépôt compte une fois, selon le langage principal identifié par GitHub. Le gris indique les dépôts sans langage identifié. Les chiffres excluent les dépôts que j’ai créés en faisant un fork.
 
-<img src="./assets/language-mix.svg" width="960" alt="Dépôts par langage principal · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Sans langage identifié (2)">
+<img src="./assets/language-mix.svg" width="960" alt="Dépôts par langage principal · Python (24), Jupyter Notebook (3), Dart (2), Shell (2), Kotlin (1), Swift (1), Sans langage identifié (3)">
 
 ## Les questions que j’explore
 

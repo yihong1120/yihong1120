@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="143" role="img" aria-labelledby="title desc">
 <title id="title">Primary language by repository</title>
-<desc id="desc">Python: 24, Jupyter Notebook: 3, Dart: 2, Shell: 2, Kotlin: 1, Swift: 1, Unclassified: 2</desc>
+<desc id="desc">Python: 24, Jupyter Notebook: 3, Dart: 2, Shell: 2, Kotlin: 1, Swift: 1, Unclassified: 3</desc>
 <style>
     text { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #f7f1df }
     .count { font-weight: 600; fill: #cbd9d1; font-variant-numeric: tabular-nums }
@@ -8,73 +8,74 @@
   </style>
 <rect width="100%" height="143" rx="8" fill="#192d2e"/>
 <svg x="3%" width="94%" height="143">
-<rect x="0.00000%" y="15" width="68.57143%" height="12" fill="#a1dac3"/>
-<line x1="2.85714%" x2="2.85714%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="5.71429%" x2="5.71429%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="8.57143%" x2="8.57143%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="11.42857%" x2="11.42857%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="14.28571%" x2="14.28571%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="17.14286%" x2="17.14286%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="20.00000%" x2="20.00000%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="22.85714%" x2="22.85714%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="25.71429%" x2="25.71429%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="28.57143%" x2="28.57143%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="31.42857%" x2="31.42857%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="34.28571%" x2="34.28571%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="37.14286%" x2="37.14286%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="40.00000%" x2="40.00000%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="42.85714%" x2="42.85714%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="45.71429%" x2="45.71429%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="48.57143%" x2="48.57143%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="51.42857%" x2="51.42857%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="54.28571%" x2="54.28571%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="57.14286%" x2="57.14286%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="60.00000%" x2="60.00000%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="62.85714%" x2="62.85714%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="65.71429%" x2="65.71429%" y1="15" y2="27" stroke="#192d2e"/>
+<rect x="0.00000%" y="15" width="66.66667%" height="12" fill="#a1dac3"/>
+<line x1="2.77778%" x2="2.77778%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="5.55556%" x2="5.55556%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="8.33333%" x2="8.33333%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="11.11111%" x2="11.11111%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="13.88889%" x2="13.88889%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="16.66667%" x2="16.66667%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="19.44444%" x2="19.44444%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="22.22222%" x2="22.22222%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="25.00000%" x2="25.00000%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="27.77778%" x2="27.77778%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="30.55556%" x2="30.55556%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="33.33333%" x2="33.33333%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="36.11111%" x2="36.11111%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="38.88889%" x2="38.88889%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="41.66667%" x2="41.66667%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="44.44444%" x2="44.44444%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="47.22222%" x2="47.22222%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="50.00000%" x2="50.00000%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="52.77778%" x2="52.77778%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="55.55556%" x2="55.55556%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="58.33333%" x2="58.33333%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="61.11111%" x2="61.11111%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="63.88889%" x2="63.88889%" y1="15" y2="27" stroke="#192d2e"/>
 <svg x="0%" y="33" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#a1dac3"/>
 <svg x="15" width="77%" height="22"><text y="18">Python</text></svg>
 <text x="100%" y="18" text-anchor="end" class="count">24</text></svg>
-<rect x="68.57143%" y="15" width="8.57143%" height="12" fill="#f98e6a"/>
-<line x1="71.42857%" x2="71.42857%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="74.28571%" x2="74.28571%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="68.57143%" x2="68.57143%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
+<rect x="66.66667%" y="15" width="8.33333%" height="12" fill="#f98e6a"/>
+<line x1="69.44444%" x2="69.44444%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="72.22222%" x2="72.22222%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="66.66667%" x2="66.66667%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
 <svg x="0%" y="56" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#f98e6a"/>
 <svg x="15" width="77%" height="22"><text y="18">Jupyter Notebook</text></svg>
 <text x="100%" y="18" text-anchor="end" class="count">3</text></svg>
-<rect x="77.14286%" y="15" width="5.71429%" height="12" fill="#eec774"/>
-<line x1="80.00000%" x2="80.00000%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="77.14286%" x2="77.14286%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
+<rect x="75.00000%" y="15" width="5.55556%" height="12" fill="#eec774"/>
+<line x1="77.77778%" x2="77.77778%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="75.00000%" x2="75.00000%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
 <svg x="0%" y="79" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#eec774"/>
 <svg x="15" width="77%" height="22"><text y="18">Dart</text></svg>
 <text x="100%" y="18" text-anchor="end" class="count">2</text></svg>
-<rect x="82.85714%" y="15" width="5.71429%" height="12" fill="#86b9dc"/>
-<line x1="85.71429%" x2="85.71429%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="82.85714%" x2="82.85714%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
+<rect x="80.55556%" y="15" width="5.55556%" height="12" fill="#86b9dc"/>
+<line x1="83.33333%" x2="83.33333%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="80.55556%" x2="80.55556%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
 <svg x="0%" y="102" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#86b9dc"/>
 <svg x="15" width="77%" height="22"><text y="18">Shell</text></svg>
 <text x="100%" y="18" text-anchor="end" class="count">2</text></svg>
-<rect x="88.57143%" y="15" width="2.85714%" height="12" fill="#b8a3c9"/>
-<line x1="88.57143%" x2="88.57143%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
+<rect x="86.11111%" y="15" width="2.77778%" height="12" fill="#b8a3c9"/>
+<line x1="86.11111%" x2="86.11111%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
 <svg x="53%" y="33" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#b8a3c9"/>
 <svg x="15" width="77%" height="22"><text y="18">Kotlin</text></svg>
 <text x="100%" y="18" text-anchor="end" class="count">1</text></svg>
-<rect x="91.42857%" y="15" width="2.85714%" height="12" fill="#d5d7ac"/>
-<line x1="91.42857%" x2="91.42857%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
+<rect x="88.88889%" y="15" width="2.77778%" height="12" fill="#d5d7ac"/>
+<line x1="88.88889%" x2="88.88889%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
 <svg x="53%" y="56" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#d5d7ac"/>
 <svg x="15" width="77%" height="22"><text y="18">Swift</text></svg>
 <text x="100%" y="18" text-anchor="end" class="count">1</text></svg>
-<rect x="94.28571%" y="15" width="5.71429%" height="12" fill="#94a3a2"/>
-<line x1="97.14286%" x2="97.14286%" y1="15" y2="27" stroke="#192d2e"/>
-<line x1="94.28571%" x2="94.28571%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
+<rect x="91.66667%" y="15" width="8.33333%" height="12" fill="#94a3a2"/>
+<line x1="94.44444%" x2="94.44444%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="97.22222%" x2="97.22222%" y1="15" y2="27" stroke="#192d2e"/>
+<line x1="91.66667%" x2="91.66667%" y1="15" y2="27" stroke="#192d2e" stroke-width="2"/>
 <svg x="53%" y="79" width="47%" height="22">
 <circle cx="4" cy="13" r="3.5" fill="#94a3a2"/>
 <svg x="15" width="77%" height="22"><text y="18">Unclassified</text></svg>
-<text x="100%" y="18" text-anchor="end" class="count">2</text></svg>
+<text x="100%" y="18" text-anchor="end" class="count">3</text></svg>
 </svg></svg>
